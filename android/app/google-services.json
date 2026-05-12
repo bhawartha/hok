@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "905797239704",
+    "project_id": "demo1-e2e50",
+    "storage_bucket": "demo1-e2e50.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905797239704:android:6e49d3b5dc177bcb9ee1ed",
+        "android_client_info": {
+          "package_name": "com.microlan.hok"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "905797239704-3ok4p9krql3jkbkt9rvhgvjfigb07tud.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.microlan.hok",
+            "certificate_hash": "f8229501deae3b7826556853f18f1d1a11790e00"
+          }
+        },
+        {
+          "client_id": "905797239704-6i4e8rukp63eto6endetk1ua0dv7hhb9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUwOARr-pFHJ4HLAj3pV_NP69pHXVfgBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "905797239704-6i4e8rukp63eto6endetk1ua0dv7hhb9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
